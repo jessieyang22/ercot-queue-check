@@ -1,0 +1,6 @@
+group,n,median_slip_from_ia,median_slip_from_first,share_within_3m
+gas,36,0.64,1.59,0.75
+other,8,-0.62,-0.13,1.0
+solar,179,6.67,18.07,0.26
+storage,154,5.52,14.09,0.31
+wind,64,1.48,8.46,0.53

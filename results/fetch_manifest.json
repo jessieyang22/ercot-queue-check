@@ -1,0 +1,516 @@
+{
+ "fetched": "2026-12-20",
+ "n_files": 102,
+ "files": [
+  {
+   "file": "RPT.00015933.0000000000000000.20261201.141857563.GIS_Report_November2026.xlsx",
+   "doclookupId": "1305373207",
+   "sha256": "1bb79a0e6b9f281cff8ac873fefc0ee03289fc592a4aabd022735e63652f37c3"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20261102.150249942.GIS_Report_October2026.xlsx",
+   "doclookupId": "1293955078",
+   "sha256": "d0b05cb6ed7420bdbc7cf45eef6e141e7238a7ef509ea1cb311a9a72a05b4cbf"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20261001.160829144.GIS_Report_September2026.xlsx",
+   "doclookupId": "1281327706",
+   "sha256": "016cddbb7082fd30e02ede6242e3f33adc79ca0f2e7fb49bc9079ebde2671d58"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20260901.143805843.GIS_Report_August2026.xlsx",
+   "doclookupId": "1269363208",
+   "sha256": "75543fb2772367aad3ca3f1ee6786e7ab1457c8c2f2e3cb76513ded2b419d5fb"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20260803.153950829.GIS_Report_July2026.xlsx",
+   "doclookupId": "1258020955",
+   "sha256": "de08cb24c9fa7c99322fcec277c7e5f75ea64c7b1ec38955c8ab3d955844f6eb"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20260701.151514224.GIS_Report_Jun2026.xlsx",
+   "doclookupId": "1245185620",
+   "sha256": "16a7306c41ed57e2c4cf69c3ce63e82b07594fa9d80503e0c1394f609a36608b"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20260601.175354118.GIS_Report_May2026.xlsx",
+   "doclookupId": "1233678977",
+   "sha256": "31f2b596c69c64af537e0653beb9a2ab64bdd2a01e03e4a818b33cbafc5c88cc"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20260501.135353679.GIS_Report_April2026.xlsx",
+   "doclookupId": "1221842626",
+   "sha256": "bf97215d9749e3d796b554e032a2d4bb5718c42ceccfa444b96bb1e69afc75fd"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20260402.154703469.GIS_Report_March2026.xlsx",
+   "doclookupId": "1210876874",
+   "sha256": "85a0ae98aa79b116c84625568cee52fc745d1200f039902122febafe6de3af8d"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20260304.132945160.GIS_Report_February2026.xlsx",
+   "doclookupId": "1200125027",
+   "sha256": "a54aaa9e02b2464016063b49ee0c778ecdd7a10d3bf6ee8c9f7b575b64822ae1"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20260202.150301327.GIS_Report_January2026.xlsx",
+   "doclookupId": "1189272131",
+   "sha256": "1ab12007c428d1c8464213df9580b750fcc451bf3152045d99d8fba9a232447d"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20260102.182044606.GIS_Report_December2025.xlsx",
+   "doclookupId": "1178164114",
+   "sha256": "ad85bd56c7e5afef1cfa0acdbb7dbc18912856f4e04558e6ee3cfda4f2b25fc6"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20251201.161210663.GIS_Report_November2025.xlsx",
+   "doclookupId": "1166799697",
+   "sha256": "c6bc22e044f01be26b9fa216af09d15318cd1d819b7d8980ef6c206e206c747a"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20251103.151054765.GIS_Report_October2025.xlsx",
+   "doclookupId": "1156887386",
+   "sha256": "2ef7b196b79c984ffea289dfe6e6f5873d2f57713e8c72d15c11432fa121eba5"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20251002.082022453.GIS_Report_September2025.xlsx",
+   "doclookupId": "1146226595",
+   "sha256": "142026fb68c9171ee390d7721b0fabf6b5f09df2169460bcac0ec869e47d729f"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20250902.142336036.GIS_Report_August2025.xlsx",
+   "doclookupId": "1136401921",
+   "sha256": "a597dd96e1e440196105a47284d38d300015b13a0e37d703051990cf81b76e5e"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20250801.153438807.GIS_Report_July2025.xlsx",
+   "doclookupId": "1126336392",
+   "sha256": "3cc4350f3a7faed55514d0c6913cd867a329278836510cb1f4844165113224ad"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20250701.154153745.GIS_Report_June2025.xlsx",
+   "doclookupId": "1116944730",
+   "sha256": "d7c5af8301101f3ce3412da3654c7255242f107468e70ea86daa58cedea7679f"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20250602.154340473.GIS_Report_May2025.xlsx",
+   "doclookupId": "1108440374",
+   "sha256": "da6b8c43e89bd5cfc297cc3d1f86defcb0216f2c4cf9bcaa9aa43f2c7ae42f4c"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20250502.142109617.GIS_Report_April2025.xlsx",
+   "doclookupId": "1099382153",
+   "sha256": "a06afb73dbd89d5b14f388c5d02b0a2c69c8732f3e965bac27bdb1a7e3aa7277"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20250401.155015010.GIS_Report_March2025.xlsx",
+   "doclookupId": "1090603400",
+   "sha256": "91ba3cc1efbfb44018bf8973eabd8ef3f55ddcad07dab49040686701d3fa1d88"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20250303.162032467.GIS_Report_February2025.xlsx",
+   "doclookupId": "1082533066",
+   "sha256": "c3dc19bb3ac5b7f7849568e485b57fda722804b988439a24122e6d03ccf6d25c"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20250203.152423155.GIS_Report_January2025.xlsx",
+   "doclookupId": "1074695716",
+   "sha256": "a88bac52377dd85ade26fffc82ec596f02c4dfec4e638d541d2668a2fcf33b3c"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20250102.162434231.GIS_Report_December2024.xlsx",
+   "doclookupId": "1065839128",
+   "sha256": "8971e6ec53126a677b937ee165ccc9edef27930199d8c98159f52f78a02c3145"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20241202.111814411.GIS_Report_November2024.xlsx",
+   "doclookupId": "1057263687",
+   "sha256": "a5865940631872acd0ae9e037b2392f48501ab131ca75c22e32b0f76ca25699b"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20241101.143132516.GIS_Report_October2024.xlsx",
+   "doclookupId": "1048921406",
+   "sha256": "c197c0f10c117d767f1324f4e221b672f99b51a2ff2f4115427d6517810ea085"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20241001.153955135.GIS_Report_September2024.xlsx",
+   "doclookupId": "1040637725",
+   "sha256": "cdcaf925b7cbce41c1e31ba2d08e1836e37f25e68466f4e037791e77d7287c4f"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20240903.150331562.GIS_Report_August_2024.xlsx",
+   "doclookupId": "1033090660",
+   "sha256": "d9a4de1de7a42139b94ce272aa0f270f4fef56c7406c5e9e0fb8399b0e6c471c"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20240801.160316902.GIS_Report_July_2024.xlsx",
+   "doclookupId": "1024398397",
+   "sha256": "5325eab4ee9ed4ca0b95729ab7dd9fd0f85334c981efd03368b51651ec147de2"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20240701.152910365.GIS_Report_June_2024.xlsx",
+   "doclookupId": "1016266648",
+   "sha256": "8496f89956dad072d05b0aae11979c04091104299bbb08935e6b71a8266e62a0"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20240603.133844667.GIS_Report_May_2024.xlsx",
+   "doclookupId": "1008947088",
+   "sha256": "5d4f9681ac1c6329ba98926848a67eb400bdc4fa5fcb47a944216d42cfbe478d"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20240501.161916854.GIS_Report_April_2024.xlsx",
+   "doclookupId": "1000410740",
+   "sha256": "439911ea4f399fb05b22b20a10b5710eb732bdcefed85662ce302c35c11bc721"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20240402.150012720.GIS_Report_March_2024.xlsx",
+   "doclookupId": "992980337",
+   "sha256": "c57a8ff2532e16b4ab825e702cfee0a27d95b19fb75fac468a99b1b7bfe55123"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20240301.134218217.GIS_Report_February_2024.xlsx",
+   "doclookupId": "984866754",
+   "sha256": "0452b513833f40c9011b50cca5b8a78bc7b7120ab73fa94339679491b13c2347"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20240201.143000986.GIS_Report_January_2024.xlsx",
+   "doclookupId": "977648492",
+   "sha256": "dcd1a0592a8b9a5f1d6c55b8156d0abd27e09cb55b3bf92d2464a85277a13668"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20240103.091813348.GIS_Report_December_2023.xlsx",
+   "doclookupId": "970314564",
+   "sha256": "6123ffd3a060e8859ffe817291f9c01db9082026df2d44709b5d360c5cd1f30c"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20231201.134610279.GIS_Report_November_2023.xlsx",
+   "doclookupId": "962307654",
+   "sha256": "fe3e62c6ee246f8b8af2a06ce99f9d4ca0370e30d902cfab0f54c8022c95ca30"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20231101.165239412.GIS_Report_October_2023.xlsx",
+   "doclookupId": "955158734",
+   "sha256": "083a06b0aeaf14e4bee0c034081f93f1f7ddf6455dc462de0a8271760e2cc4c2"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20231002.145841676.GIS_Report_September_2023.xlsx",
+   "doclookupId": "948062882",
+   "sha256": "371535f81ab805d67097ec6ef9bfc742c2facacbc897d46b7124eb5f8802574c"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20230901.124457846.GIS_Report_August_2023.xlsx",
+   "doclookupId": "940745494",
+   "sha256": "dbe6417d4e0276bbb03803bf3451fb3a1abd1c4e1f18bb962f14ab9ed976a8c4"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20230801.170125599.GIS_Report_July_2023.xlsx",
+   "doclookupId": "933488414",
+   "sha256": "f4b88e33ddafecc01b1df3d382c18105cd5cbaf651e42b27128cb1d6f817267a"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20230707.165928212.GIS_Report_June_2023_Corrected.xlsx",
+   "doclookupId": "927713161",
+   "sha256": "a0ff4ed15c4c9cbd3624bf39561efd6b71815adbc24d49f2edb9c8df89b2d7ea"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20230703.142031505.GIS_Report_June_2023.xlsx",
+   "doclookupId": "926762534",
+   "sha256": "083b34dd1f10e7640882a73e4539f3fa5c505f16b202576243aa71a426d637d6"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20230601.161933459.GIS_Report_May_2023.xlsx",
+   "doclookupId": "919518116",
+   "sha256": "39b4eff19b902182522e39fb66c284296675013a0fa4af06a20a063b1ea0829f"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20230501.153542085.GIS_Report_April_2023.xlsx",
+   "doclookupId": "912546955",
+   "sha256": "6c645921dd18936e1f06e4f5dfdf227825d92c228f01cea5fa78287afd4ec401"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20230403.163645372.GIS_Report_March_2023.xlsx",
+   "doclookupId": "906419157",
+   "sha256": "3dcc15c5f9be2b692a0c47156108113bf839e03607f48659d7b5ada9e484de99"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20230301.153803998.GIS_Report_February_2023.xlsx",
+   "doclookupId": "899267190",
+   "sha256": "067a230f1910f0ce9b7b5f868068cc229233a647e20d57b103ecaf4dc6646e0c"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20230201.151242964.GIS_Report_January_2023.xlsx",
+   "doclookupId": "893256274",
+   "sha256": "4aff6b9981f49731995531807ac8d2559db7b7517e5c3aa3c2acc053b725761d"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20230103.153656314.GIS_Report_December_2022.xlsx",
+   "doclookupId": "887101481",
+   "sha256": "74798f2aacd45f0b3d5389d8ece64d48edd55482af25ea857799035416bf42cd"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20221201.132350552.GIS_Report_November_2022.xlsx",
+   "doclookupId": "880205769",
+   "sha256": "80672844730ac511fd537b53736af15775451514f55ed25a47378932f1210074"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20221101.170135569.GIS_Report_October_2022.xlsx",
+   "doclookupId": "874040494",
+   "sha256": "c04493ee74936d4994ad515f302ff0972f652f632ebd10159543c08b03390f3a"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20221003.165016535.GIS_Report_September_2022.xlsx",
+   "doclookupId": "868099123",
+   "sha256": "c5b215749996be6685b8c28648e823f7e6726bbaa438a32e5918bd8e44830a06"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20220901.161336491.GIS_Report_August_2022.xlsx",
+   "doclookupId": "861601058",
+   "sha256": "a791bb0abe135d02e53428bf854889b8cd7604c80d22dedc10a3a006b97149a1"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20220801.173527983.GIS_Report_July_2022.xlsx",
+   "doclookupId": "855376126",
+   "sha256": "52d324e3584e465886cd3773e1760e4d199348fca907c55a716281464b3aa300"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20220701.162335725.GIS_Report_June_2022.xlsx",
+   "doclookupId": "849149153",
+   "sha256": "c51d6b82c5c5a39d5d3edadc9a52dd4083b22bf076e174a51d15960eb68850aa"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20220602.162029124.GIS_Report_May_2022.xlsx",
+   "doclookupId": "843369722",
+   "sha256": "cd1010cc1cdeecea1c34988d597ebf9207d2c5585bc67216d2d31a18dd0a3a6d"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20220504.092614719.GIS_Report_April_2022_Corrected.xlsx",
+   "doclookupId": "837644903",
+   "sha256": "f5ebaa736562492e7ea460444400e5e9bdff05704dca7538fc430678ad3207e5"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20220502.165208888.GIS_Report_April_2022.xlsx",
+   "doclookupId": "837318856",
+   "sha256": "68a69cd8bc4629c3c9ccbc3baba6f177c4738d56c7605bcb6d5cc22f55ff9e6f"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20220404.141130184.GIS_Report_March_2022.xlsx",
+   "doclookupId": "832041070",
+   "sha256": "9ad543b7abb99e3f1e3c6069118fb34f704329b149383c42303bf78e394b272b"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20220301.174729960.GIS_Report_February_2022.xlsx",
+   "doclookupId": "825830714",
+   "sha256": "836bb1e9ba4f580a328d4d278ab4ccf7762e320a8316e237b4af97b83f364755"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20220202.154851118.GIS_Report_January_2022.xlsx",
+   "doclookupId": "820851733",
+   "sha256": "e77d7f84c6c8d8ee3a1adc11b7f6031e3c05c677309a588187a2aa6f7a6efbce"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20220103.152849652.GIS_Report_December_2021.xlsx",
+   "doclookupId": "815339609",
+   "sha256": "7dea19ae3dd4698a807f0e312ae8055cdc009efec656aa492058ed20a6ec3d91"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20211202.114343789.GIS_Report_November_2021.xlsx",
+   "doclookupId": "809511315",
+   "sha256": "899c141576bc6dbaa1f3d6ae969ceafd809098fb673f865a260873a58f62d73e"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20211101.170706197.GIS_Report_October_2021.xlsx",
+   "doclookupId": "803957469",
+   "sha256": "5c2250e323c7b85d2db5ae78ea65f754697149d408b9df69cfedd8d7fe855cd0"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20211001.170123594.GIS_Report_September_2021.xlsx",
+   "doclookupId": "798413276",
+   "sha256": "e28ab8c7ed588934686967681dc0fed3b6ba437d4f8f631348202896b5035e18"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20210903.152344112.GIS_Report_August_2021.xlsx",
+   "doclookupId": "793396043",
+   "sha256": "8dcacf3f6b55eff9122b0230ed1da76fa393ac6dadfde1bcc5d3b30e46d353ec"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20210802.144345384.GIS_Report_July_2021.xlsx",
+   "doclookupId": "787673083",
+   "sha256": "cf1c74569ef07d49313e93ee4ff64acc1d7d571ab0347ed8e1db28227a887018"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20210701.101226034.GIS_Report_June_2021.xlsx",
+   "doclookupId": "781956094",
+   "sha256": "a787db89c6ad526938b0678cc532ccc9be18ac83df9bab9d910ae24c45383a0d"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20210601.140654451.GIS_Report_May_2021.xlsx",
+   "doclookupId": "776756681",
+   "sha256": "96dbc7d7266d588b93d2020e4772065b966e8584943e07ab54b51b2f37b89c3d"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20210503.103114134.GIS_Report_April_2021.xlsx",
+   "doclookupId": "771727340",
+   "sha256": "bad036b856b76b3b36edc60ea1b12018e5d7c36843030881412aa3bad8aaf460"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20210401.153226116.GIS_Report_March_2021.xlsx",
+   "doclookupId": "766296439",
+   "sha256": "bb46e45a3d5a5ca6ca62c2519c94fb7f3e76e79e809cc1d5b627c5270376f3c8"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20210301.144308905.GIS_Report_February_2021.xlsx",
+   "doclookupId": "761126976",
+   "sha256": "273a088494ef49a94184867583d651e386e8328a04d98eaadc22eaf888b3e2aa"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20210201.161602306.GIS_Report_January_2021.xlsx",
+   "doclookupId": "756481450",
+   "sha256": "26760298c8c65973079282cd9de1a7f2e8c1acf423739e81088d2701ffa91977"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20210104.164618321.GIS_Report_December_2020.xlsx",
+   "doclookupId": "751889941",
+   "sha256": "b531f803957b3ba42fec77a8c31ec27fc410f792d5dd27f0426852c14e0abc39"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20201201.163659168.GIS_Report_November_2020.xlsx",
+   "doclookupId": "746380681",
+   "sha256": "1256c6203af39bbd6e9ba5261bfd901c5345088ed514deff1b0b50feb91a2775"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20201102.150131138.GIS_Report_October_2020.xlsx",
+   "doclookupId": "741795478",
+   "sha256": "2cede06cccd1238b1af6cd1acb5913b73f877792d1d0aeb4e3894aa3c4bc1cc4"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20201001.144132960.GIS_Report_September_2020.xlsx",
+   "doclookupId": "736732903",
+   "sha256": "3ab98e0690c45f8836a63eb6f82c8b26b6f550340c8bbaf2dc12fdf7b19d3c0a"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200901.173218047.GIS_Report_August_2020.xlsx",
+   "doclookupId": "731966427",
+   "sha256": "c0e7abf6ca8f923a6f8c878f788d67bf15e4ea165297ff62dd990a86fc0681a2"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200806.140248919.GIS_Report_July_2020_CORRECTION2.xlsx",
+   "doclookupId": "727752682",
+   "sha256": "af1a6ebfaf701741d967094c0505d946cd27875fc04680c49990c1f980e1f37c"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200804.091017925.GIS_Report_July_2020_CORRECTION.xlsx",
+   "doclookupId": "727392249",
+   "sha256": "1f0b91a4ce4b11dfa8bfc443a707758af94759583942ed70fbadd428d965a51c"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200803.145717910.GIS_Report_July_2020.xlsx",
+   "doclookupId": "727269142",
+   "sha256": "514b07677b7cad39d73e0eb72a8b272a8801329b662eaa7c45b663cf745da6f5"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200708.120707681.GIS_Report_June_2020_Correction.xlsx",
+   "doclookupId": "723102590",
+   "sha256": "168caeee08b04a689ba29d44f3696fdab99e7acda35f7cd1f3cc09a2293f8307"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200702.115212572.GIS_Report_June_2020.xlsx",
+   "doclookupId": "722149144",
+   "sha256": "52d68b02a05d22e41c311fb1173f0e89543c8d14039c4b425b299d0324d3f490"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200701.162817022.GIS_Report_April_2020_revised.xlsx",
+   "doclookupId": "722024277",
+   "sha256": "8b1c4a3212eea335d22890b0136aeb9da3d5327b5731eee31b9886197c570789"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518694.GIS_Report_April_2020.xlsx",
+   "doclookupId": "721696787",
+   "sha256": "7d2b6ef8924423e578097522be78e56807e303eadb1cc957d630d969487605b5"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518693.GIS_Report_July_2019.xlsx",
+   "doclookupId": "721696920",
+   "sha256": "2ea00590d208d5cb30386b08d65f8f9206230233483433c2ca34c1ef9e8708d2"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518692.GIS_Report_December_2018.xlsx",
+   "doclookupId": "721696919",
+   "sha256": "31e276f8e19daec036c007815c907409d3500f07b24678746be4c820cc6d98b5"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518650.GIS_Report_January_2019.xlsx",
+   "doclookupId": "721696918",
+   "sha256": "20f9e6eaea621ced4a9ca4a39e3c00321aec95fe5a01904c9da0e96094e5dbcd"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518646.GIS_Report_January_2020.xlsx",
+   "doclookupId": "721696786",
+   "sha256": "676dd62234223355987b30eb698e749006a846d6ec34ace6cdf6b35abb858b17"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518644.GIS_Report_November_2019.xlsx",
+   "doclookupId": "721696784",
+   "sha256": "ed8b96db875d8abd0ecec02650e9f7a803921e5ca96b71b2ef89ba5680a3675b"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518582.GIS_Report_February_2020.xlsx",
+   "doclookupId": "721696783",
+   "sha256": "ef64c44b8f8b335142dc10cac234122201f483dc43681d40ee471912891c2000"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518582.GIS_Report_February_2019.xlsx",
+   "doclookupId": "721696782",
+   "sha256": "4580be117f94f24b6e23997ebedc3e6fa26cfb18f3b559bbdb6b8855bc521716"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518581.GIS_Report_May_2019.xlsx",
+   "doclookupId": "721696917",
+   "sha256": "918639218504bce09c1de0a6b773424afd4d9ed3c7f8c86165a59842e63caecf"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518520.GIS_Report_December_2019.xlsx",
+   "doclookupId": "721696781",
+   "sha256": "c4b383da1c131b8b1d0111def67df41e6782fb856ac6db786c4e29cf6bf316e5"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518519.GIS_Report_March_2020.xlsx",
+   "doclookupId": "721696780",
+   "sha256": "58bde6f8d6071fcfc1b26a19ad04040bae79b0ed61afb306d6413347bea2dba4"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518517.GIS_Report_August_2019.xlsx",
+   "doclookupId": "721696779",
+   "sha256": "f8d0b9ef0896b22d7ac7761a099463c0cf7cd79bd383ec3bbb467c91e7ebf27b"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518423.GIS_Report_March_2019.xlsx",
+   "doclookupId": "721696916",
+   "sha256": "0402efd42553cd9dc3ca9386aa49cdef368b89d25bd11348bd09595b5626cde4"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518422.GIS_Report_June_2019.xlsx",
+   "doclookupId": "721696778",
+   "sha256": "c5f3c4558bff46a41185e0950644a5f1517fd18206b1affcf9e2d95a38899c89"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518394.GIS_Report_April_2019.xlsx",
+   "doclookupId": "721696777",
+   "sha256": "3431dd74d30294b85dabbd63e70c859c6870f88ca773ca803995afa034ca9be0"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518393.GIS_Report_September_2019.xlsx",
+   "doclookupId": "721696776",
+   "sha256": "f82fbe1d90bd8d996cc8d67fed1ecc205188425ff36112de75d5db7d91e3b37e"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518310.GIS_Report_May_2020.xlsx",
+   "doclookupId": "721696775",
+   "sha256": "5316be22c77c28714f71951fcd86a769f7b1af712a2acf3d4102988ac0d6e6b7"
+  },
+  {
+   "file": "RPT.00015933.0000000000000000.20200629.154518297.GIS_Report_October_2019.xlsx",
+   "doclookupId": "721696774",
+   "sha256": "25767c417dad66255e231ecadf3c76c9e20e7de3259984422cc589bea07b85be"
+  }
+ ]
+}

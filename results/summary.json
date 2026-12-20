@@ -1,0 +1,33 @@
+{
+ "latest_report_month": "2026-11-01",
+ "n_report_months": 96,
+ "n_projects_in_panel": 3272,
+ "cohort_years": [
+  2019,
+  2021
+ ],
+ "cohort_n": 736,
+ "cohort_share_synced": 0.303,
+ "cohort_share_exited": 0.417,
+ "cohort_share_inactive": 0.046,
+ "cohort_share_pending": 0.234,
+ "cohort_n_exited": 307,
+ "exited_share_fis_approved": 0.254,
+ "exited_share_ia_signed": 0.143,
+ "exited_median_years_fis_to_exit": 2.88,
+ "slip_n_synced": 441,
+ "slip_median_months_from_ia": 3.8,
+ "slip_share_within_3m": 0.372,
+ "slip_share_late_over_6m": 0.429,
+ "slip_ss_n": 333,
+ "slip_ss_median_months_from_ia": 6.4,
+ "slip_ss_median_months_from_first": 16.2,
+ "slip_ss_share_late_over_6m": 0.514,
+ "crowd_low_share_synced": 0.301,
+ "crowd_high_share_synced": 0.339,
+ "crowd_diff_high_minus_low": 0.038,
+ "crowd_diff_ci95": [
+  -0.044,
+  0.123
+ ]
+}
